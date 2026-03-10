@@ -15,9 +15,9 @@ Pine Script v6 was introduced by TradingView as the latest iteration, but a huge
 
 ### 2. Feature Availability
 
-Pine Script v6 introduced new capabilities (improved type system, methods, objects, enhanced map/array support, etc.) that may be essential for one indicator but unnecessary for another. If a simpler indicator works perfectly in v5 with no need for v6 features, there is no reason to force a migration.
+Pine Script v6 introduced new capabilities (such as improved error messages, enhanced `import` behavior, and other refinements) that may be essential for one indicator but unnecessary for another. If a simpler indicator works perfectly in v5 with no need for v6 features, there is no reason to force a migration.
 
-- A complex indicator using v6-only features (e.g., user-defined types, method syntax) must be published in v6.
+- A complex indicator using v6-only features must be published in v6.
 - A straightforward overlay or oscillator that only uses basic built-ins works fine in v5 and gains nothing from upgrading.
 
 ### 3. Dependency on Existing Libraries or Code
